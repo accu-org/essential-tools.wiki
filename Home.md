@@ -3,7 +3,7 @@ This wiki acts as a guide for which software tools are considered to be helpful 
 #### Tool Categories
 - [Test Frameworks](wiki/Test-Frameworks)
 - [Profiling Tools](wiki/Profiling Tools)
-- [Code Template Tools (Example section)](wiki/Code-Scrapbook-(An-example-page))
+- [Code Template Tools (Example section)](wiki/Code-Template-Tools-(Example-section))
 
 #### What's Essential?
 
