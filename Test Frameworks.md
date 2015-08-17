@@ -8,7 +8,7 @@ C
 -------------------------------
 **[Check](http://check.sourceforge.net/)** - A unit testing framework for C.
 
-**[Unity]()** - Simple Unit Testing for C.
+**[Unity](https://github.com/ThrowTheSwitch/Unity)** - Simple Unit Testing for C.
 
 Unity appears in James W. Grenning's book [Test Driven Development for Embedded C](https://pragprog.com/book/jgade/test-driven-development-for-embedded-c).
 
