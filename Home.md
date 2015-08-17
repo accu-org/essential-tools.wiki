@@ -7,6 +7,8 @@ This wiki acts as a guide for which software tools are considered by members of 
 # Profiling Tools
 ## Windows
 [VerySleepy](https://github.com/accu-org/essential-tools/wiki/VerySleepy)
+## Linux
+[perf](https://perf.wiki.kernel.org/index.php/Main_Page)
 
 # Code Template Tools (Example section)
 [Code Scrapbook (An example page)](https://github.com/accu-org/essential-tools/wiki/Code-Scrapbook-(An-example-page))
