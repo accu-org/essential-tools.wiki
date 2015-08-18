@@ -5,7 +5,6 @@ This wiki acts as a guide for which software tools are considered to be helpful 
 - [Profiling Tools](wiki/Profiling Tools)
 - [Cloud Backup (Layout 1)](wiki/Cloud-Backup-(Layout-1))
 - [Cloud Backup (Layout 2)](wiki/Cloud-Backup-(Layout-2))
-- [Code Template Tools (Example section)](wiki/Code-Template-Tools-(Example-section))
 
 #### What's Essential?
 
