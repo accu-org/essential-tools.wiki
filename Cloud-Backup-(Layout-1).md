@@ -1,21 +1,29 @@
 **Contents**  
-[SpiderOak](#spideroak)  
+**[IDrive](#IDrive)**  
+**[Dropbox](#Dropbox)**  
+**[Duplicity](#Duplicity)**  
+**[SDF](#SDF)**  
+**[Symform](#Symform)**  
+**[rsnapshot](#rsnapshot)**  
+**[Amazon S3](#Amazon S3)**  
+**[Crashplan](#Crashplan)**  
+**[SpiderOak](#SpiderOak)**  
 
-**[IDrive](http://www.idrive.com)**
+###[IDrive](http://www.idrive.com)
 
 "Enterprise class secure data protection for all of your business computers, servers, Exchange, SQL, NAS and mobile devices."
 
 _Xavier says:_  
 I originally thought I'd found what I was looking for in IDrive, as they apparently offer incremental backups with full Linux CLI support.  Getting their scripts working takes a bit of fiddling, but it's not too bad.  Unfortunately (and I only found this out after buying a 2-year sub), their Linux support doesn't include full synchronisation - files deleted from my server after they've been backed up remain in the backup forever (or until manually deleted).  Obviously, this breaks the backup idea, since at best, I'd restore the system with (for example) most of the email everyone deleted over the last year.  Apparently, if you're running Windows or OSX (or Android, natch), the IDrive backup stuff can properly handle synchronisation; it's just Linux that's SOL.
 
-**[Dropbox](http://www.dropbox.com)**
+###[Dropbox](http://www.dropbox.com)
 
 "Dropbox keeps your files safe, synced, and easy to share."
 
 _Cyclops says:_  
 Dropbox does seem to offer some Linux support, where you can mount a synchronised directory on your machine, then sym-link the stuff you want backed up into that.  Alternately, you can create an account with them and just upload files directly on-demand - this uses a 3rd party script (https://github.com/andreafabrizi/Dropbox-Uploader ) - which is essentially the Duplicity-and-friends solution above.
 
-**[Duplicity](http://duplicity.nongnu.org/)**
+###[Duplicity](http://duplicity.nongnu.org/)
 
 "Duplicity backs directories by producing encrypted tar-format volumes and uploading them to a remote or local file server."
 
@@ -25,7 +33,7 @@ I'm seriously considering [Duplicity  on] Amazon S3, as it looks pretty cheap fo
 _Polaris says:_  
 I've used Duplicity/Amazon S3 for about 10 years now, with well over 100Gb of data, doing daily/weekly/monthly backups from a handful of servers. Never had a single problem. Servers with cPanel interface automatically, otherwise I have a handful of scripts which simplify things for me. 
 
-**[SDF](http://sdf.org/)**
+###[SDF](http://sdf.org/)
 
 "The Super Dimension Fortress is a networked community of free software authors, teachers, librarians, students, researchers, hobbyists, computer enthusiasts, the aural and visually impaired."
 
@@ -34,7 +42,7 @@ The free shell account service I've started using for my email has something the
 
 In terms of whether SDF will remain around, it's existed since the late 1980s.
 
-**[Symform](http://www.symform.com/)**
+###[Symform](http://www.symform.com/)
 
 "Cloud storage for all your digital stuff"
 
@@ -47,7 +55,7 @@ It's quite a good way of getting lots of 'free' backup space - if you have the b
 
 It does run on Linux, as well as Windows & Macs, and they support multi-device sync as well as plain backup.
 
-**[rsnapshot](http://rsnapshot.org/)**
+###[rsnapshot](http://rsnapshot.org/)
 
 "rsnapshot is a filesystem snapshot utility based on rsync. rsnapshot makes it easy to make periodic snapshots of local machines, and remote machines over ssh."
 
@@ -63,7 +71,7 @@ You need to plan your cron tasks with an eye to the amount of work each process 
 
 It is not going to work with pure cloud storage. A cloud server, yes. bear in mind that rsnapshot does not encrypt the backup.
 
-**[Amazon S3](https://aws.amazon.com/s3/)**
+###[Amazon S3](https://aws.amazon.com/s3/)
 
 _Mimic says:_  
 Amazon S3 is one of the things we use. It’s pretty simple to use and works a bit like rsync, so you get incremental backups.
@@ -74,7 +82,7 @@ The command line is something like this:
 
 (The --delete option will delete from your s3 bucket anything deleted from /home since the last invocation (otherwise nothing gets deleted from your s3 bucket.))
 
-**[Crashplan](http://www.code42.com/crashplan/)**
+###[Crashplan](http://www.code42.com/crashplan/)
 
 "CrashPlan makes it easy to protect your digital life, so you can get back to what’s important in real life."
 
