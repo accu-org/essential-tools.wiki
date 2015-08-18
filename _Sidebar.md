@@ -1,1 +1,1 @@
-[Home](wiki)
+[Home](/accu-org/essential-tools/wiki)
