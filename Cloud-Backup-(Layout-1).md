@@ -5,7 +5,7 @@
 **[SDF](#sdf)**  
 **[Symform](#symform)**  
 **[rsnapshot](#rsnapshot)**  
-**[Amazon S3](#amazons3)**  
+**[Amazon S3](#amazon-s3)**  
 **[Crashplan](#crashplan)**  
 **[SpiderOak](#spideroak)**  
 
