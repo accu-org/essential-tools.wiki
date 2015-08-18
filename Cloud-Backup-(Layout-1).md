@@ -78,7 +78,7 @@ The command line is something like this:
 
 "CrashPlan makes it easy to protect your digital life, so you can get back to what’s important in real life."
 
-**[SpiderOak](https://spideroak.com/)**
+###[SpiderOak](https://spideroak.com/)
 
 "Keep control of your life with our Zero Knowledge cloud-based backup solutions. Most people don't care about privacy. We do."
 
