@@ -1,13 +1,13 @@
 **Contents**  
-**[IDrive](#IDrive)**  
-**[Dropbox](#Dropbox)**  
-**[Duplicity](#Duplicity)**  
-**[SDF](#SDF)**  
-**[Symform](#Symform)**  
+**[IDrive](#idrive)**  
+**[Dropbox](#dropbox)**  
+**[Duplicity](#duplicity)**  
+**[SDF](#sdf)**  
+**[Symform](#symform)**  
 **[rsnapshot](#rsnapshot)**  
-**[Amazon S3](#Amazon S3)**  
-**[Crashplan](#Crashplan)**  
-**[SpiderOak](#SpiderOak)**  
+**[Amazon S3](#amazon s3)**  
+**[Crashplan](#crashplan)**  
+**[SpiderOak](#spideroak)**  
 
 ###[IDrive](http://www.idrive.com)
 
