@@ -18,6 +18,7 @@ C++
 
 **[Catch](https://github.com/philsquared/Catch)** - A modern, C++-native, header-only, framework for unit-tests, TDD and BDD.
 
+**[Trompeloeil](https://github.com/rollbear/trompeloeil)** - A modern, header only, mocking framework for use with any unit-test systems.
 
 C#
 -------------------------------
