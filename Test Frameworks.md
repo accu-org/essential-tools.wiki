@@ -23,6 +23,8 @@ C#
 -------------------------------
 **[NUnit](http://nunit.org)** - A unit-testing framework for all .Net languages.
 
+**[xUnit.Net](http://xunit.github.io/)** - A free, open source, community-focused unit testing tool for the .NET Framework.
+
 
 Java
 -------------------------------
