@@ -3,7 +3,7 @@ This wiki acts as a guide for which software tools are considered to be helpful 
 #### Tool Categories
 - [Test Frameworks](wiki/Test-Frameworks)
 - [Profiling and Code Coverage Tools](wiki/Profiling and Code Coverage Tools)
-- [Cloud Backup](wiki/Cloud-Backup-(Layout-1))
+- [Cloud Backup](wiki/Cloud-Backup)
 
 #### What's Essential?
 
