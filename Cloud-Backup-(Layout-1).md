@@ -1,20 +1,30 @@
 **Contents**  
+**[Amazon S3](#amazon-s3)**  
+**[Crashplan](#crashplan)**  
 **[IDrive](#idrive)**  
 **[Dropbox](#dropbox)**  
 **[Duplicity](#duplicity)**  
-**[SDF](#sdf)**  
-**[Symform](#symform)**  
 **[rsnapshot](#rsnapshot)**  
-**[Amazon S3](#amazon-s3)**  
-**[Crashplan](#crashplan)**  
+**[SDF](#sdf)**  
 **[SpiderOak](#spideroak)**  
+**[Symform](#symform)**  
 
-###[IDrive](http://www.idrive.com)
+***
 
-_Enterprise class secure data protection for all of your business computers, servers, Exchange, SQL, NAS and mobile devices._
+###[Amazon S3](https://aws.amazon.com/s3/)
 
-**Xavier**:
-I originally thought I'd found what I was looking for in IDrive, as they apparently offer incremental backups with full Linux CLI support.  Getting their scripts working takes a bit of fiddling, but it's not too bad.  Unfortunately (and I only found this out after buying a 2-year sub), their Linux support doesn't include full synchronisation - files deleted from my server after they've been backed up remain in the backup forever (or until manually deleted).  Obviously, this breaks the backup idea, since at best, I'd restore the system with (for example) most of the email everyone deleted over the last year.  Apparently, if you're running Windows or OSX (or Android, natch), the IDrive backup stuff can properly handle synchronisation; it's just Linux that's SOL.
+**Mimic**:
+Amazon S3 is one of the things we use. It’s pretty simple to use and works a bit like rsync, so you get incremental backups.
+
+The command line is something like this:
+
+  >  aws s3 sync /home s3://my-s3-bucket --delete
+
+(The --delete option will delete from your s3 bucket anything deleted from /home since the last invocation (otherwise nothing gets deleted from your s3 bucket.))
+
+###[Crashplan](http://www.code42.com/crashplan/)
+
+_CrashPlan makes it easy to protect your digital life, so you can get back to what’s important in real life._
 
 ###[Dropbox](http://www.dropbox.com)
 
@@ -33,27 +43,12 @@ I'm seriously considering [Duplicity  on] Amazon S3, as it looks pretty cheap fo
 **Polaris**:
 I've used Duplicity/Amazon S3 for about 10 years now, with well over 100Gb of data, doing daily/weekly/monthly backups from a handful of servers. Never had a single problem. Servers with cPanel interface automatically, otherwise I have a handful of scripts which simplify things for me. 
 
-###[SDF](http://sdf.org/)
+###[IDrive](http://www.idrive.com)
 
-_The Super Dimension Fortress is a networked community of free software authors, teachers, librarians, students, researchers, hobbyists, computer enthusiasts, the aural and visually impaired._
+_Enterprise class secure data protection for all of your business computers, servers, Exchange, SQL, NAS and mobile devices._
 
-**Angel**:
-The free shell account service I've started using for my email has something they call the metaarray, which currently allows storage of up to 200 GB per user. It's available to members who donate $36 US a year or more (meta-arpa members). You get normal NetBSD shell access via ssh / scp / etc. (or maybe that was CentOS on that machine -- most of their machines are NetBSD) as well as use of owncloud. 
-
-In terms of whether SDF will remain around, it's existed since the late 1980s.
-
-###[Symform](http://www.symform.com/)
-
-_Cloud storage for all your digital stuff_
-
-**Beast**:
-Symform give you 10GB free, and then you can donate free space/bandwidth to their network to get more space, you get 50% back, so if you donate 1TB, you can use 500GB of backup space. They basically slice up & encrypt your data and dump each slice on 96 computers belonging to other users, with 64 slices being your data and 32 being redundant slices, so it can cope with 33% of the PCs going down at once (and it will self-heal if PCs do go down).
-
-(They basically make their money by selling the 25% of your space that is not used to people who want to pay money rather than donate space, so it should be a sustainable model which is important when looking for cheap backup space).
-
-It's quite a good way of getting lots of 'free' backup space - if you have the bandwidth you could get a 2TB USB drive for £70 and then get 1TB of backup 'for free' (until the USB drive fails, when you'd have to replace it)
-
-It does run on Linux, as well as Windows & Macs, and they support multi-device sync as well as plain backup.
+**Xavier**:
+I originally thought I'd found what I was looking for in IDrive, as they apparently offer incremental backups with full Linux CLI support.  Getting their scripts working takes a bit of fiddling, but it's not too bad.  Unfortunately (and I only found this out after buying a 2-year sub), their Linux support doesn't include full synchronisation - files deleted from my server after they've been backed up remain in the backup forever (or until manually deleted).  Obviously, this breaks the backup idea, since at best, I'd restore the system with (for example) most of the email everyone deleted over the last year.  Apparently, if you're running Windows or OSX (or Android, natch), the IDrive backup stuff can properly handle synchronisation; it's just Linux that's SOL.
 
 ###[rsnapshot](http://rsnapshot.org/)
 
@@ -71,20 +66,14 @@ You need to plan your cron tasks with an eye to the amount of work each process 
 
 It is not going to work with pure cloud storage. A cloud server, yes. bear in mind that rsnapshot does not encrypt the backup.
 
-###[Amazon S3](https://aws.amazon.com/s3/)
+###[SDF](http://sdf.org/)
 
-**Mimic**:
-Amazon S3 is one of the things we use. It’s pretty simple to use and works a bit like rsync, so you get incremental backups.
+_The Super Dimension Fortress is a networked community of free software authors, teachers, librarians, students, researchers, hobbyists, computer enthusiasts, the aural and visually impaired._
 
-The command line is something like this:
+**Angel**:
+The free shell account service I've started using for my email has something they call the metaarray, which currently allows storage of up to 200 GB per user. It's available to members who donate $36 US a year or more (meta-arpa members). You get normal NetBSD shell access via ssh / scp / etc. (or maybe that was CentOS on that machine -- most of their machines are NetBSD) as well as use of owncloud. 
 
-  >  aws s3 sync /home s3://my-s3-bucket --delete
-
-(The --delete option will delete from your s3 bucket anything deleted from /home since the last invocation (otherwise nothing gets deleted from your s3 bucket.))
-
-###[Crashplan](http://www.code42.com/crashplan/)
-
-_CrashPlan makes it easy to protect your digital life, so you can get back to what’s important in real life._
+In terms of whether SDF will remain around, it's existed since the late 1980s.
 
 ###[SpiderOak](https://spideroak.com/)
 
@@ -92,3 +81,16 @@ _Keep control of your life with our Zero Knowledge cloud-based backup solutions.
 
 **Havok**:
 I use SpiderOak for my laptop and that works very well also. They've been around for a while and do offer full encryption built in. I actually have unlimited space up there, which is pretty cool.
+
+###[Symform](http://www.symform.com/)
+
+_Cloud storage for all your digital stuff_
+
+**Beast**:
+Symform give you 10GB free, and then you can donate free space/bandwidth to their network to get more space, you get 50% back, so if you donate 1TB, you can use 500GB of backup space. They basically slice up & encrypt your data and dump each slice on 96 computers belonging to other users, with 64 slices being your data and 32 being redundant slices, so it can cope with 33% of the PCs going down at once (and it will self-heal if PCs do go down).
+
+(They basically make their money by selling the 25% of your space that is not used to people who want to pay money rather than donate space, so it should be a sustainable model which is important when looking for cheap backup space).
+
+It's quite a good way of getting lots of 'free' backup space - if you have the bandwidth you could get a 2TB USB drive for £70 and then get 1TB of backup 'for free' (until the USB drive fails, when you'd have to replace it)
+
+It does run on Linux, as well as Windows & Macs, and they support multi-device sync as well as plain backup.
