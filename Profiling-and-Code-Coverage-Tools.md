@@ -1,5 +1,5 @@
-[Profiling](https://en.wikipedia.org/wiki/Profiling_%28computer_programming%29) - dynamic program analysis, usually to aid program optimization.
-  [Code coverage](https://en.wikipedia.org/wiki/Code_coverage) - the degree to which the source code of a program is tested by a particular test suite.
+[Profiling](https://en.wikipedia.org/wiki/Profiling_%28computer_programming%29) - dynamic program analysis, usually to aid program optimization.  
+[Code coverage](https://en.wikipedia.org/wiki/Code_coverage) - the degree to which the source code of a program is tested by a particular test suite.
 
 **Contents**  
 [Linux](#linux)  
