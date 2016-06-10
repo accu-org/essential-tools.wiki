@@ -9,3 +9,5 @@ C/C++
 [**CppCheck**](http://cppcheck.sourceforge.net/) - A tool for static C/C++ code analysis
 
 [**Duplo**](https://github.com/dlidstrom/Duplo) ([original](http://duplo.sourceforge.net/)) - C/C++/Java duplicate source code block finder.
+
+[**PVS-Studio**](http://www.viva64.com/en/pvs-studio/) - Static Code Analyzer for C, C++ and C#.
