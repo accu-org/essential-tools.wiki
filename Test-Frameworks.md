@@ -21,6 +21,8 @@ C++
 -------------------------------
 [**Catch**](https://github.com/philsquared/Catch) - A modern, C++-native, header-only, framework for unit-tests, TDD and BDD.
 
+[**doctest**](https://github.com/onqtam/doctest/) - The lightest feature-rich C++ single-header testing framework for unit tests and TDD. Tests can be part of the module it tests. Modelled after Catch.
+
 [**Trompeloeil**](https://github.com/rollbear/trompeloeil) - A modern, header only, mocking framework for use with any unit-test systems.
 
 
